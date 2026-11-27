@@ -11,7 +11,7 @@
 </h1>
 
 <p align="center">
-  <b>DDNet için gelişmiş cheat client — Aimbot, Hareket, Uçuş ve Görsel yardımcıları ile donatılmış.</b>
+  <b>Advanced cheat client for DDNet — packed with Aimbot, Movement, Flight and Visual assists.</b>
 </p>
 
 <p align="center">
@@ -24,244 +24,244 @@
 
 ---
 
-## 📋 İçindekiler
+## 📋 Table of Contents
 
-- [🎯 Özellikler](#-özellikler)
-- [🔫 Aimbot Sistemi](#-aimbot-sistemi)
-- [🏃 Hareket Yardımcıları](#-hareket-yardımcıları)
-- [🚀 Uçuş Yardımcıları](#-uçuş-yardımcıları)
-- [👁️ Görsel Yardımcılar](#️-görsel-yardımcılar)
-- [🛠️ Kurulum](#️-kurulum)
-- [⚙️ Derleme](#️-derleme)
-- [🤝 Katkıda Bulunma](#-katkıda-bulunma)
+- [🎯 Features](#-features)
+- [🔫 Aimbot System](#-aimbot-system)
+- [🏃 Movement Assists](#-movement-assists)
+- [🚀 Flight Assists](#-flight-assists)
+- [👁️ Visual Helpers](#️-visual-helpers)
+- [🛠️ Installation](#️-installation)
+- [⚙️ Building](#️-building)
+- [🤝 Contributing](#-contributing)
 
 ---
 
-## 🎯 Özellikler
+## 🎯 Features
 
-WaestaClient, DDNet oyun deneyiminizi bir üst seviyeye taşıyan **40'tan fazla özellik** sunar. Tüm özellikler varsayılan olarak **kapalıdır** — istediğiniz özellikleri ayarlar menüsünden aktif edin.
+WaestaClient offers **40+ features** that take your DDNet experience to the next level. All features are **OFF by default** — enable what you need from the settings menu.
 
-### 🏗️ Mimari
+### 🏗️ Architecture
 
 ```
 WaestaClient
-├── 🔫 Aimbot         → Hedefleme, otomatik ateş, hook aimbot
-├── 🏃 Hareket        → Buzdan kaçınma, denge, koruma sistemleri
-├── 🚀 Uçuş           → Pilot, Hook/Fly Ride, Triple Fly
-└── 👁️ Görsel          → ESP, menzil gösterici, tahmin yolu
+├── 🔫 Aimbot         → Targeting, auto fire, hook aimbot
+├── 🏃 Movement       → Ice avoidance, balance, protection systems
+├── 🚀 Flight         → Pilot, Hook/Fly Ride, Triple Fly
+└── 👁️ Visuals        → ESP, range indicators, predicted path
 ```
 
 ---
 
-## 🔫 Aimbot Sistemi
+## 🔫 Aimbot System
 
-| Özellik | Açıklama | Modlar |
-|---------|----------|--------|
-| **Hook Aimbot** | Hook'u otomatik hedefe yönlendirir | Yakın / Düşük HP / Tahminli |
-| **Weapon Aimbot** | Silahı hedefe yönlendirir | Yakın / Düşük HP / Tahminli |
-| **Gizli Aim** | İmleciniz değişmez, sunucu tarafında hedefleme | — |
-| **Otomatik Ateş** | Menzile girince otomatik ateş eder | — |
-| **Otomatik Hook** | Menzile girince otomatik hook atar | — |
-| **Auto Hammer** | Otomatik çekiç vurma | Yakın / Donmuş Öncelikli |
-| **Hedef İşaretleyici** | Hedefe kırmızı çizgi + nişangah çizer | — |
-| **Hedef Kutusu** | Hedefin etrafında turuncu kare | — |
-| **FOV Gösterici** | Görüş açısı çizgileri | — |
+| Feature | Description | Modes |
+|---------|-------------|-------|
+| **Hook Aimbot** | Automatically aims hook at target | Closest / Lowest HP / Predicted |
+| **Weapon Aimbot** | Automatically aims weapon at target | Closest / Lowest HP / Predicted |
+| **Hidden Aim** | Your cursor stays still, targeting is server-side | — |
+| **Auto Fire** | Automatically fires when target is in range | — |
+| **Auto Hook** | Automatically hooks when target is in range | — |
+| **Auto Hammer** | Automatic hammer swing | Closest / Frozen Priority |
+| **Target Marker** | Red line + crosshair drawn to target | — |
+| **Target Box** | Orange box around the target | — |
+| **FOV Indicator** | Field of view lines displayed | — |
 
 <details>
-<summary>💡 <b>Aimbot Modları Detay</b></summary>
+<summary>💡 <b>Aimbot Modes Detail</b></summary>
 
-- **Mod 0 — Yakın:** En yakın oyuncuyu hedefler
-- **Mod 1 — Düşük HP:** En düşük HP'li oyuncuyu hedefler
-- **Mod 2 — Tahminli:** Oyuncunun 3 tick sonraki pozisyonunu hesaplar
+- **Mode 0 — Closest:** Targets the nearest player
+- **Mode 1 — Lowest HP:** Targets the player with the lowest health
+- **Mode 2 — Predicted:** Calculates the target's position 3 ticks ahead
 
 </details>
 
 ---
 
-## 🏃 Hareket Yardımcıları
+## 🏃 Movement Assists
 
-### Temel Hareket
+### Basic Movement
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Otomatik Zıplama** | Yürürken otomatik zıplar (3 mod) |
-| **Moonwalk** | Yön tuşuna basılıyken ileri-geri sallanma |
-| **Otomatik Hook** | Düşerken en yakın yüzeye hook atar |
-| **Otomatik Ateş** | Sürekli ateş |
-| **Hızlı Durma** | Anında durma (yön / yön+hook modları) |
+| Feature | Description |
+|---------|-------------|
+| **Auto Jump** | Automatically jumps while walking (3 modes) |
+| **Moonwalk** | Rapidly alternates direction while holding a key |
+| **Auto Hook** | Hooks to nearest surface when falling |
+| **Auto Fire** | Continuous fire |
+| **Fast Stop** | Instant stop (direction / direction+hook modes) |
 
-### 🛡️ Koruma Sistemleri
+### 🛡️ Protection Systems
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Buzdan Kaçınma** | Freeze tile'ları algılar ve yön değiştirir |
-| **Atılma Koruması** | Uçurumdan düşmeyi engeller |
-| **Hook Asma** | Hook ile havada asılı kalma |
-| **Hook Kaçış** | Freeze'e çekilirken hook'u bırakır |
-| **Zıplama Kurtarma** | Freeze'e düşerken otomatik zıplar |
-| **Freeze'de /kill** | Freeze olunca otomatik /kill |
-| **Anti Fling** | Fırlatılmayı engeller (durdur / ters modlar) |
-| **Jump Save** | Freeze/Death/İkisi algılayıp zıplar |
-| **Hook Avoid** | Hook tehlikesini algılar (iptal / yönlendir) |
-| **Freeze Kaçınma** | Gelişmiş freeze engelleme (ters / zıpla / hook) |
-| **Greedy Avoid** | Agresif kaçınma modu |
-| **Anti AFK** | AFK atılmayı engeller |
+| Feature | Description |
+|---------|-------------|
+| **Ice Avoidance** | Detects freeze tiles and reverses direction |
+| **Throw Protection** | Prevents falling off edges |
+| **Hook Hang** | Hang in the air using hook |
+| **Hook Escape** | Releases hook when being pulled into freeze |
+| **Jump Recovery** | Automatically jumps when falling into freeze |
+| **Kill on Freeze** | Sends /kill when frozen |
+| **Anti Fling** | Prevents being flung (stop / reverse modes) |
+| **Jump Save** | Detects freeze/death and jumps to safety |
+| **Hook Avoid** | Detects hook danger (cancel / redirect modes) |
+| **Freeze Avoidance** | Advanced freeze prevention (reverse / jump / hook) |
+| **Greedy Avoid** | Aggressive avoidance mode |
+| **Anti AFK** | Prevents AFK kick |
 
-### 🎭 Gizli Özellikler
+### 🎭 Stealth Features
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Fake Aim** | Sahte nişan (spin / random / ters / yakın / sabit) |
-| **Ghost Move** | Yön, hook ve zıplama gizleme |
-| **Kenar Dengesi** | Platform kenarında denge (yön / hook / ikisi) |
-
----
-
-## 🚀 Uçuş Yardımcıları
-
-| Özellik | Açıklama | Modlar |
-|---------|----------|--------|
-| **Pilot** | İmlece doğru uçuş | Basit / Yumuşak / Agresif |
-| **Hook Ride** | Hook ile sürüklenme | Yukarı / Yönlü |
-| **Fly Ride** | Oyuncuya tutunarak uçma | Yakın / İmlece Doğru |
-| **Triple Fly** | Üçlü uçuş sistemi | Otomatik / Manuel |
-| **Hook Hover** | Havada asılı kalma | Tavan / En Yakın |
-| **Laser Unfreeze** | Lazerle donmuş oyuncuyu çözme | Yakın / En Donmuş |
-| **Laser Solve** | Lazer açısı çözücü | — |
+| Feature | Description |
+|---------|-------------|
+| **Fake Aim** | Fake crosshair (spin / random / reverse / nearest / fixed) |
+| **Ghost Move** | Hides direction, hook and jump inputs |
+| **Edge Balance** | Balances on platform edges (direction / hook / both) |
 
 ---
 
-## 👁️ Görsel Yardımcılar
+## 🚀 Flight Assists
+
+| Feature | Description | Modes |
+|---------|-------------|-------|
+| **Pilot** | Fly towards your cursor | Simple / Smooth / Aggressive |
+| **Hook Ride** | Ride using hook | Upward / Directional |
+| **Fly Ride** | Fly by hooking onto players | Closest / Cursor Direction |
+| **Triple Fly** | Triple fly system | Auto / Manual |
+| **Hook Hover** | Hover in the air | Ceiling / Nearest Surface |
+| **Laser Unfreeze** | Unfreeze frozen players with laser | Closest / Most Frozen |
+| **Laser Solve** | Laser angle solver | — |
+
+---
+
+## 👁️ Visual Helpers
 
 ### HUD & ESP
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Modül Paneli** | Aktif özellikleri gösteren HUD |
-| **Kalan Zıplama** | Kalan zıplama hakkını gösterir |
-| **Ekran Dışı Oklar** | Görünmeyen oyuncuları ok ile gösterir |
-| **Trajectory ESP** | Tüm oyuncuların yolunu tahmin eder |
+| Feature | Description |
+|---------|-------------|
+| **Module Panel** | HUD showing active features |
+| **Remaining Jumps** | Shows remaining jump count |
+| **Offscreen Arrows** | Arrows pointing to players off screen |
+| **Trajectory ESP** | Predicts path of all players |
 
-### Menzil Göstericileri
+### Range Indicators
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Hook Menzil Çemberi** | Hook menzilini gösterir |
-| **Hammer Vurma Alanı** | Çekiç menzilini gösterir |
-| **Hammer FOV** | Çekiç görüş açısını gösterir |
-| **Silah Nişan Çizgisi** | Silah yönünde çizgi |
-| **Düşman Zıplama Sayısı** | Düşmanların kalan zıplamasını gösterir |
+| Feature | Description |
+|---------|-------------|
+| **Hook Range Circle** | Displays hook range |
+| **Hammer Area** | Displays hammer hit zone |
+| **Hammer FOV** | Displays hammer field of view |
+| **Weapon Aim Line** | Line in weapon direction |
+| **Enemy Jumps** | Shows remaining jumps of enemies |
 
-### Harita & Efektler
+### Map & Effects
 
-| Özellik | Açıklama |
-|---------|----------|
-| **Tile Outlines** | Freeze/Death tile çerçeveleri |
-| **Tahmin Edilen Yol** | Kendi yolunuzu tahmin eder |
-| **Rainbow Tee** | Gökkuşağı renk efekti |
-| **Trail** | Arkada iz bırakma |
-
----
-
-## 🛠️ Kurulum
-
-### Hazır Build (Kolay Yol)
-
-1. **Releases** sayfasından son sürümü indirin
-2. Klasörü istediğiniz yere çıkartın
-3. `DDNet.exe` dosyasını çalıştırın
-4. Ayarlar → WaestaClient sekmesinden özellikleri açın
-
-### ⚠️ Önemli Notlar
-
-- Tüm özellikler varsayılan olarak **kapalıdır**
-- Ayarlar `%APPDATA%\DDNet\settings_waesta.cfg` dosyasında saklanır
-- `data/waestaclient/` klasörü exe ile aynı dizinde olmalıdır
+| Feature | Description |
+|---------|-------------|
+| **Tile Outlines** | Freeze/Death tile outlines |
+| **Predicted Path** | Predicts your own trajectory |
+| **Rainbow Tee** | Rainbow color effect |
+| **Trail** | Leaves a trail behind you |
 
 ---
 
-## ⚙️ Derleme
+## 🛠️ Installation
 
-### Gereksinimler
+### Pre-built Release (Easy Way)
+
+1. Download the latest release from the **Releases** page
+2. Extract the folder wherever you want
+3. Run `DDNet.exe`
+4. Go to Settings → WaestaClient to enable features
+
+### ⚠️ Important Notes
+
+- All features are **OFF** by default
+- Settings are saved to `%APPDATA%\DDNet\settings_waesta.cfg`
+- The `data/waestaclient/` folder must be in the same directory as the exe
+
+---
+
+## ⚙️ Building
+
+### Requirements
 
 - **Windows 10/11**
-- **Visual Studio 2022+** (C++ desteği ile)
+- **Visual Studio 2022+** (with C++ support)
 - **CMake 3.20+**
 - **Git**
 
-### Adımlar
+### Steps
 
 ```powershell
-# 1. Repoyu klonlayın
+# 1. Clone the repository
 git clone https://github.com/WaestaCode/WaestaClient.git
 cd WaestaClient
 
-# 2. Build klasörü oluşturun
+# 2. Create build directory
 mkdir build
 cd build
 
-# 3. CMake ile yapılandırın
+# 3. Configure with CMake
 cmake .. -G "Visual Studio 17 2022" -A x64
 
-# 4. Derleyin
+# 4. Build
 cmake --build . --config Release --target game-client
 
-# 5. Çalıştırın
+# 5. Run
 .\Release\DDNet.exe
 ```
 
 ---
 
-## 🎮 Kullanım
+## 🎮 Usage
 
-### Ayarlar Menüsü
+### Settings Menu
 
-WaestaClient ayarlarına erişmek için:
+Access WaestaClient settings via:
 
 ```
-Ayarlar → WaestaClient (sidebar'dan)
+Settings → WaestaClient (from the sidebar)
 ```
 
-4 ana sekme bulunur:
+There are 4 main tabs:
 
-| Sekme | İçerik |
-|-------|--------|
-| 🔫 **Aimbot** | Hedefleme, otomatik ateş/hook, auto hammer |
-| 🏃 **Hareket** | Zıplama, koruma, kaçınma, denge |
-| 🚀 **Uçuş** | Pilot, hook/fly ride, triple fly, laser |
-| 👁️ **Görsel** | ESP, menzil, tahmin, efektler |
+| Tab | Contents |
+|-----|----------|
+| 🔫 **Aimbot** | Targeting, auto fire/hook, auto hammer |
+| 🏃 **Movement** | Jumping, protection, avoidance, balance |
+| 🚀 **Flight** | Pilot, hook/fly ride, triple fly, laser |
+| 👁️ **Visual** | ESP, range indicators, predictions, effects |
 
-### Hızlı Başlangıç
+### Quick Start
 
-1. **Hareket Yardımcıları Aktif** → Açın
-2. **Buzdan Kaçınma** → Açın (freeze tile'larından otomatik kaçınır)
-3. **Hook Menzil Çemberi** → Açın (hook menzilini görsel olarak gösterir)
-4. İstediğiniz diğer özellikleri açın
+1. Enable **Movement Assists** → Turn on
+2. Enable **Ice Avoidance** → Automatically avoids freeze tiles
+3. Enable **Hook Range Circle** → Visually shows hook range
+4. Enable any other features you want
 
 ---
 
-## 📂 Proje Yapısı
+## 📂 Project Structure
 
 ```
 WaestaClient/
 ├── src/
 │   ├── game/client/components/tclient/
-│   │   ├── waesta.cpp          # Ana cheat motoru (~1800+ satır)
-│   │   ├── waesta.h            # WaestaClient sınıf tanımı
-│   │   ├── menus_waesta.cpp    # Ayarlar menü UI
+│   │   ├── waesta.cpp          # Main cheat engine (~1800+ lines)
+│   │   ├── waesta.h            # WaestaClient class definition
+│   │   ├── menus_waesta.cpp    # Settings menu UI
 │   │   └── menus_tclient.cpp   # WaestaClient sidebar
 │   └── engine/shared/
-│       └── config_variables_waesta.h  # Tüm config değişkenleri
-├── data/waestaclient/          # Logo, font, dil dosyaları
-├── build/                      # Derleme çıktıları
+│       └── config_variables_waesta.h  # All config variables
+├── data/waestaclient/          # Logo, fonts, language files
+├── build/                      # Build output
 └── README.md
 ```
 
 ---
 
-## 🔧 Config Değişkenleri
+## 🔧 Config Variables
 
-Tüm config değişkenleri `wc_` prefix'i ile başlar. Konsola yazarak da değiştirilebilir:
+All config variables start with the `wc_` prefix. They can also be changed via console:
 
 ```
 wc_aimbot_enabled 1
@@ -271,32 +271,32 @@ wc_aimbot_fov 180
 ```
 
 <details>
-<summary>📋 <b>Tüm Config Değişkenleri Listesi</b></summary>
+<summary>📋 <b>Full Config Variables List</b></summary>
 
 #### Aimbot
-| Değişken | Varsayılan | Aralık | Açıklama |
-|----------|-----------|--------|----------|
-| `wc_aimbot_enabled` | 0 | 0-1 | Ana aimbot toggle |
+| Variable | Default | Range | Description |
+|----------|---------|-------|-------------|
+| `wc_aimbot_enabled` | 0 | 0-1 | Main aimbot toggle |
 | `wc_aimbot_hook` | 0 | 0-1 | Hook aimbot |
-| `wc_aimbot_weapon` | 0 | 0-1 | Silah aimbot |
-| `wc_aimbot_mode` | 0 | 0-2 | Mod seçimi |
-| `wc_aimbot_fov` | 90 | 1-360 | Görüş açısı |
-| `wc_aimbot_range` | 800 | 100-10000 | Menzil |
+| `wc_aimbot_weapon` | 0 | 0-1 | Weapon aimbot |
+| `wc_aimbot_mode` | 0 | 0-2 | Mode selection |
+| `wc_aimbot_fov` | 90 | 1-360 | Field of view |
+| `wc_aimbot_range` | 800 | 100-10000 | Range |
 
-#### Hareket
-| Değişken | Varsayılan | Açıklama |
-|----------|-----------|----------|
-| `wc_movement_enabled` | 0 | Ana hareket toggle |
-| `wc_ice_avoid` | 0 | Buzdan kaçınma |
-| `wc_fast_stop` | 0 | Hızlı durma |
-| `wc_balance` | 0 | Kenar dengesi |
-| `wc_hook_avoid` | 0 | Hook tehlike engelleme |
+#### Movement
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `wc_movement_enabled` | 0 | Main movement toggle |
+| `wc_ice_avoid` | 0 | Ice avoidance |
+| `wc_fast_stop` | 0 | Fast stop |
+| `wc_balance` | 0 | Edge balance |
+| `wc_hook_avoid` | 0 | Hook danger prevention |
 
-#### Uçuş
-| Değişken | Varsayılan | Açıklama |
-|----------|-----------|----------|
-| `wc_flight_enabled` | 0 | Ana uçuş toggle |
-| `wc_pilot` | 0 | Pilot modu |
+#### Flight
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `wc_flight_enabled` | 0 | Main flight toggle |
+| `wc_pilot` | 0 | Pilot mode |
 | `wc_hook_ride` | 0 | Hook ride |
 | `wc_fly_ride` | 0 | Fly ride |
 | `wc_triple_fly` | 0 | Triple fly |
@@ -305,26 +305,26 @@ wc_aimbot_fov 180
 
 ---
 
-## 🤝 Katkıda Bulunma
+## 🤝 Contributing
 
-Katkılarınızı bekliyoruz! Yeni özellik eklemek veya bug düzeltmek için:
+Contributions are welcome! To add a new feature or fix a bug:
 
-1. Bu repoyu **fork** edin
-2. Yeni bir **branch** oluşturun (`git checkout -b yeni-ozellik`)
-3. Değişikliklerinizi **commit** edin (`git commit -m 'Yeni özellik eklendi'`)
-4. Branch'inizi **push** edin (`git push origin yeni-ozellik`)
-5. Bir **Pull Request** açın
+1. **Fork** this repository
+2. Create a new **branch** (`git checkout -b new-feature`)
+3. **Commit** your changes (`git commit -m 'Add new feature'`)
+4. **Push** your branch (`git push origin new-feature`)
+5. Open a **Pull Request**
 
 ---
 
-## ⚠️ Sorumluluk Reddi
+## ⚠️ Disclaimer
 
-Bu proje eğitim amaçlıdır. Kullanımdan doğan sonuçlardan kullanıcı sorumludur. Hile kullanımı sunucu kurallarını ihlal edebilir ve ban ile sonuçlanabilir.
+This project is for educational purposes only. The user is responsible for any consequences arising from its use. Using cheats may violate server rules and result in a ban.
 
 ---
 
 <p align="center">
-  <b>WaestaClient</b> ile DDNet deneyiminizi bir üst seviyeye taşıyın! 🚀
+  <b>Take your DDNet experience to the next level with WaestaClient!</b> 🚀
 </p>
 
 <p align="center">
